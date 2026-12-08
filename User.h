@@ -22,6 +22,7 @@ public:
     string getFullName() const;
     string getEmail() const;
 
+  //	Allows the Student class to override profile().
     virtual void profile() const;
     virtual ~User() = default;
 };

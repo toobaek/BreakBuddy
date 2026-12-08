@@ -14,21 +14,27 @@ private:
     bool isHost;
     string meetingSpot;
     string note;
+    string date;
 
 public:
     BreakSlot();
 
     void setAvailability(string building, int start,
                          int end, bool host,
-                         string spot, string note);
+                         string spot, string note,
+                         string date = "");
 
     string getBuilding() const;
     int getStartTime() const;
     int getEndTime() const;
     string getMeetingSpot() const;
     string getNote() const;
+    string getDate() const;
+
     bool getIsHost() const;
     bool isAvailable() const;
+
+    static string getTodayDate();
 
     void clearAvailability();
     void showAvailability() const;
